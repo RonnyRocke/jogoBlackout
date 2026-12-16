@@ -1,0 +1,19 @@
+COMO GERAR O APK (sem instalar nada no PC)
+
+1) Crie conta gratis em github.com e um repositorio novo (privado serve).
+2) Envie TODO o conteudo desta pasta (inclusive a pasta oculta .github) para o repositorio:
+   "Add file > Upload files", arraste tudo e confirme (Commit).
+3) Aba "Actions" > "Build APK" > "Run workflow". Espere uns 3-5 minutos.
+4) Abra a execucao concluida > "Artifacts" > baixe "blackout-apk" (zip) > extraia app-debug.apk.
+5) Passe o APK para o celular e abra. Se pedir, permita "instalar apps de fontes desconhecidas".
+
+CONTROLES NO CELULAR
+- Dedo esquerdo (tela esquerda): analogico de movimento.
+- Dedo direito (tela direita): analogico de mira; empurre ate a borda para atirar/atacar.
+- ATACAR / ACAO(X) / CORRER (liga-desliga) / AGACHAR (liga-desliga).
+- ARMAS: segure e arraste na direcao da arma (roda); toque rapido troca para a proxima.
+- Barra do topo: pausa, proxima arma, maos livres, e "..." (largar, falar, urinar, cagar, vomitar, armas 1-6).
+- Pausa/menus de teclado: aparece um direcional + OK/VOLTAR.
+- Botao Voltar do Android = pausar.
+
+Para alterar o jogo depois: troque app/src/main/assets/index.html e rode o workflow de novo.
